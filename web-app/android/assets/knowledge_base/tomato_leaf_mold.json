@@ -1,0 +1,35 @@
+{
+  "crop": "Tomato",
+  "disease": "Leaf Mold",
+  "scientific_name": "Passalora fulva",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Pale green or yellow spots appear on upper leaf surfaces.",
+    "Olive-green to brown velvety fungal growth develops on the lower leaf surface.",
+    "Older leaves are generally affected first.",
+    "Infected leaves may wither, dry and fall.",
+    "Severe infection may affect blossoms and fruit."
+  ],
+  "favourable_conditions": [
+    "High relative humidity, particularly above 85 percent",
+    "Poor air circulation",
+    "Prolonged leaf wetness"
+  ],
+  "prevention": [
+    "Maintain good ventilation and plant spacing.",
+    "Use resistant varieties where available.",
+    "Avoid wetting foliage during irrigation.",
+    "Remove infected plant debris."
+  ],
+  "management": [
+    "Inspect both upper and lower leaf surfaces.",
+    "Remove severely affected leaves where appropriate.",
+    "Improve airflow around plants.",
+    "Maintain suitable humidity in protected cultivation."
+  ],
+  "chemical_control": "Use only products currently registered for tomato leaf mold in India. Follow the product label and consult an agricultural expert.",
+  "sources": [
+    "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold",
+    "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/tomato-leaf-mold/"
+  ]
+}

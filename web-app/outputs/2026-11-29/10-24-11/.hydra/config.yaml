@@ -1,0 +1,25 @@
+base:
+  metadata: '{"get_bos_id":128000, "get_eos_ids":[128009, 128001]}'
+  model_class: llama3
+  params: /home/sarthak/agrisaarthi/models/llama32_1b/original/params.json
+  checkpoint: /home/sarthak/agrisaarthi/models/llama32_1b/original/consolidated.00.pth
+  tokenizer_path: /home/sarthak/agrisaarthi/models/llama32_1b/original/tokenizer.model
+model:
+  use_sdpa_with_kv_cache: true
+  use_kv_cache: true
+  dtype_override: fp32
+quantization:
+  qmode: 8da4w
+  group_size: 128
+  embedding_quantize: 4,32
+backend:
+  xnnpack:
+    enabled: true
+    extended_ops: true
+export:
+  output_dir: /home/sarthak/agrisaarthi/models/exported
+  output_name: agrisaarthi_llama32_1b
+  max_seq_length: 128
+  max_context_length: 128
+debug:
+  verbose: true

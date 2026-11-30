@@ -1,0 +1,37 @@
+{
+  "crop": "Potato",
+  "disease": "Early blight",
+  "scientific_name": "Alternaria solani",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Small dark brown or black lesions appear mainly on older leaves.",
+    "Spots enlarge and develop characteristic concentric rings resembling a target.",
+    "Yellow tissue may develop around the spots.",
+    "Severe infection can cause extensive leaf drying.",
+    "Similar lesions may appear on stems and tubers."
+  ],
+  "favourable_conditions": [
+    "Warm weather",
+    "High humidity",
+    "Rainy weather and leaf wetness"
+  ],
+  "prevention": [
+    "Use healthy, disease-free seed tubers.",
+    "Practise crop rotation.",
+    "Remove infected plant debris.",
+    "Maintain balanced crop nutrition.",
+    "Avoid unnecessarily prolonged leaf wetness."
+  ],
+  "management": [
+    "Inspect older leaves for dark spots with concentric rings.",
+    "Remove and properly dispose of infected plant debris.",
+    "Maintain suitable irrigation and crop nutrition.",
+    "Consult a local agricultural expert for further management."
+  ],
+  "chemical_control": "Use only products currently registered for potato early blight in India. Follow the product label and local agricultural expert advice.",
+  "sources": [
+    "https://ppqs.gov.in/sites/default/files/potato.pdf",
+    "https://rkbassam.aau.ac.in/crops/Potato",
+    "https://agritech.tnau.ac.in/horticulture/horti_vegetables_potato.html"
+  ]
+}

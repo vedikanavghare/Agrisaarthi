@@ -1,0 +1,36 @@
+{
+  "crop": "Grape",
+  "disease": "Esca (Black Measles)",
+  "scientific_name": "Complex of wood-infecting fungi, including Phaeomoniella chlamydospora and Phaeoacremonium species",
+  "disease_type": "Fungal trunk disease complex",
+  "symptoms": [
+    "Leaves develop characteristic interveinal stripes.",
+    "On red grape varieties, stripes may appear dark red; on white varieties, they may appear yellow.",
+    "Affected leaf tissue dries and becomes necrotic.",
+    "Leaves may dry completely and fall prematurely.",
+    "Berries may develop small dark spots surrounded by brown-purple rings.",
+    "Severely affected berries may crack, dry or spoil.",
+    "Cut sections of affected trunks or canes may show dark spots arranged in rings."
+  ],
+  "favourable_conditions": [
+    "Infection is associated with fungal spores entering susceptible pruning wounds.",
+    "Rainfall during the dormant pruning period can contribute to spore release and infection."
+  ],
+  "prevention": [
+    "Use healthy planting material.",
+    "Avoid unnecessary injuries to trunks and canes.",
+    "Use careful pruning practices.",
+    "Inspect vines regularly for trunk and cane symptoms."
+  ],
+  "management": [
+    "Identify and monitor affected vines.",
+    "Remove severely affected or dead vine parts where appropriate.",
+    "Protect pruning wounds using locally recommended practices.",
+    "Seek advice from a grape disease specialist for suspected trunk disease."
+  ],
+  "chemical_control": "Established wood infections cannot be eradicated simply by fungicide applications. Obtain expert advice on pruning-wound protection and affected vine management.",
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/grape/esca-black-measles/",
+    "https://ipm.ucanr.edu/legacy_assets/PDF/PMG/pmggrape.pdf"
+  ]
+}

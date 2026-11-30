@@ -1,0 +1,35 @@
+{
+  "crop": "Corn (maize)",
+  "disease": "Northern Leaf Blight",
+  "scientific_name": "Exserohilum turcicum",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Long elliptical greyish-green or tan lesions develop on leaves.",
+    "Lesions may become several centimetres long.",
+    "Older lesions may have grey or brown centres.",
+    "Lesions can merge and cause extensive leaf blighting.",
+    "Severe infection may cause premature drying of leaves."
+  ],
+  "favourable_conditions": [
+    "High humidity",
+    "Frequent rainfall",
+    "Prolonged leaf wetness"
+  ],
+  "prevention": [
+    "Grow locally recommended resistant or tolerant maize hybrids.",
+    "Practise crop rotation.",
+    "Manage infected crop residues.",
+    "Maintain suitable field sanitation."
+  ],
+  "management": [
+    "Inspect leaves for long elliptical lesions.",
+    "Monitor disease progression, especially on lower leaves.",
+    "Manage infected crop residues appropriately.",
+    "Consult a local agricultural expert for further management."
+  ],
+  "chemical_control": "Use only currently registered products for maize leaf blight in the relevant location. Follow product labels and local agricultural expert advice.",
+  "sources": [
+    "https://kvkanjaw.nic.in/pages/Package/pp/maize.html",
+    "https://tnagriculture.in/common_portal/assets/uploads/desk/crop-production-guide-2020.pdf"
+  ]
+}

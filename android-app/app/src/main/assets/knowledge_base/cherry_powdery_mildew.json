@@ -1,0 +1,34 @@
+{
+  "crop": "Cherry (including sour)",
+  "disease": "Powdery mildew",
+  "scientific_name": "Podosphaera clandestina",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "White or grey powdery patches appear on young leaves.",
+    "Infected leaves may curl, pucker or become distorted.",
+    "Young shoots may become stunted or distorted.",
+    "White powdery growth may appear on fruit.",
+    "Severe infections may cause premature leaf drop."
+  ],
+  "favourable_conditions": [
+    "Warm temperatures",
+    "High humidity",
+    "Dense tree canopies with poor air circulation"
+  ],
+  "prevention": [
+    "Prune dense canopies to improve air circulation.",
+    "Monitor young leaves and shoots regularly.",
+    "Choose less susceptible varieties where suitable."
+  ],
+  "management": [
+    "Inspect young leaves, shoots and fruit for white powdery growth.",
+    "Remove infected shoots where appropriate.",
+    "Maintain good airflow through proper pruning.",
+    "Seek local agricultural advice if infection becomes widespread."
+  ],
+  "chemical_control": "Use only products registered for cherry powdery mildew in the relevant location. Follow current product labels and consult a local agricultural expert.",
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/cherry/powdery-mildew/",
+    "https://treefruit.wsu.edu/crop-protection/disease-management/cherry-powdery-mildew/"
+  ]
+}

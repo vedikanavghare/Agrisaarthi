@@ -1,0 +1,7 @@
+filename,crop,actual_condition,image_path
+tomato photo 1.jpeg,Tomato,symptomatic_unknown,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 1.jpeg
+tomato photo 2.jpeg,Tomato,symptomatic_unknown,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 2.jpeg
+tomato photo 3.jpeg,Tomato,symptomatic_unknown,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 3.jpeg
+tomato photo 4.jpeg,Tomato,healthy,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 4.jpeg
+tomato photo 5.jpeg,Tomato,healthy,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 5.jpeg
+tomato photo 6.jpeg,Tomato,symptomatic_unknown,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 6.jpeg

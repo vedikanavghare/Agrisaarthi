@@ -1,0 +1,38 @@
+{
+  "crop": "Tomato",
+  "disease": "Tomato Yellow Leaf Curl Virus",
+  "scientific_name": "Tomato yellow leaf curl virus complex",
+  "disease_type": "Viral disease",
+  "symptoms": [
+    "Young leaves curl and become distorted.",
+    "Leaflets may roll upward or downward.",
+    "Leaves may become yellow and smaller.",
+    "Plants become stunted with shortened internodes.",
+    "Severely affected plants may produce few or no fruits."
+  ],
+  "favourable_conditions": [
+    "Presence of infected planting material",
+    "High populations of whitefly vectors",
+    "Presence of alternate host weeds"
+  ],
+  "prevention": [
+    "Use healthy, virus-free seedlings.",
+    "Monitor whitefly populations.",
+    "Remove infected plants according to local recommendations.",
+    "Control alternate host weeds around fields.",
+    "Use locally recommended tolerant varieties where available."
+  ],
+  "management": [
+    "Inspect plants for leaf curling, yellowing and stunting.",
+    "Check for whiteflies on the undersides of leaves.",
+    "Remove severely infected plants according to local agricultural advice.",
+    "Manage whitefly vectors through integrated pest management."
+  ],
+  "chemical_control": "There is no curative treatment for virus-infected plants. Vector management must use only currently registered products and local expert recommendations.",
+  "diagnostic_warning": "Leaf curling may also result from other viruses, pests or environmental stress. Laboratory diagnosis may be required.",
+  "sources": [
+    "https://agritech.tnau.ac.in/org_farm/orgfarm_hortidiseases.html",
+    "https://rkbassam.aau.ac.in/crops/Vegetables?active=tomato",
+    "https://niphm.gov.in/IPMPackages/Tomato-R.pdf"
+  ]
+}

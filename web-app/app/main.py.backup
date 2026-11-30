@@ -1,0 +1,646 @@
+import streamlit as st
+import sys 
+from pathlib import Path 
+from PIL import Image
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+from scripts.crop_predictor import (
+    load_crop_model,
+    load_class_names,
+    predict_disease
+)
+
+# ==========================================
+# AGRISAARTHI - MAIN APPLICATION
+# ==========================================
+
+st.set_page_config(
+    page_title="Agrisaarthi",
+    page_icon="🌱",
+    layout="centered",
+    initial_sidebar_state="collapsed"
+)
+
+@st.cache_resource
+def get_prediction_resources():
+    model = load_crop_model()
+    class_names = load_class_names()
+    return model, class_names
+
+# ==========================================
+# OFFICIAL AGRISAARTHI COLOUR PALETTE
+# ==========================================
+
+COLORS = {
+    "mauve": "#D4B5C2",
+    "olive": "#75853E",
+    "forest": "#131B11",
+    "leaf": "#598923",
+    "terracotta": "#AE7B6A",
+    "sage_teal": "#4B6861",
+    "deep_olive": "#576F1C",
+    "green": "#447111",
+    "woodland": "#334E3C",
+    "light_sage": "#84AF57",
+    "dark_olive": "#203015",
+    "deep_green": "#2D5007",
+    "background": "#F5F6F0",
+    "card": "#EAF0E2",
+    "white": "#FFFFFF"
+}
+
+# ==========================================
+# LANGUAGE CONTENT
+# ==========================================
+
+TEXT = {
+
+    "English": {
+        "choose": "Choose Your Preferred Language",
+        "tagline": "Smart Agriculture • Healthy Crops • Better Future",
+        "welcome": "Welcome to Agrisaarthi!",
+        "subtitle": "Your Smart Agricultural Assistant",
+        "description": "Identify crop diseases and receive simple "
+                       "agricultural guidance.",
+        "diagnosis": "Crop Disease Diagnosis",
+        "upload": "Upload or capture a crop photograph",
+        "advisory": "Agricultural Advice",
+        "advisory_desc": "Get simple guidance for crop care and disease management.",
+        "history": "My Results",
+        "history_desc": "View your previous crop diagnoses.",
+        "start": "Start Crop Diagnosis",
+        "change": "Change Language",
+        "footer": "Healthy Crops, Prosperous Farmers"
+    },
+
+    "मराठी": {
+        "choose": "तुमची आवडती भाषा निवडा",
+        "tagline": "स्मार्ट शेती • निरोगी पिके • उज्ज्वल भविष्य",
+        "welcome": "ॲग्रीसारथीमध्ये आपले स्वागत आहे!",
+        "subtitle": "तुमचा स्मार्ट शेती सहाय्यक",
+        "description": "पिकांचे रोग ओळखा आणि सोप्या भाषेत "
+                       "शेतीविषयक मार्गदर्शन मिळवा.",
+        "diagnosis": "पिकांच्या रोगांची तपासणी",
+        "upload": "पिकाचा फोटो अपलोड करा किंवा काढा",
+        "advisory": "शेतीविषयक सल्ला",
+        "advisory_desc": "पिकांची काळजी आणि रोग व्यवस्थापनासाठी सोपा सल्ला मिळवा.",
+        "history": "माझे निकाल",
+        "history_desc": "तुमच्या मागील पीक तपासणीचे निकाल पाहा.",
+        "start": "पीक तपासणी सुरू करा",
+        "change": "भाषा बदला",
+        "footer": "निरोगी पिके, समृद्ध शेतकरी"
+    },
+
+    "हिंदी": {
+        "choose": "अपनी पसंदीदा भाषा चुनें",
+        "tagline": "स्मार्ट कृषि • स्वस्थ फसलें • बेहतर भविष्य",
+        "welcome": "अग्रीसारथी में आपका स्वागत है!",
+        "subtitle": "आपका स्मार्ट कृषि सहायक",
+        "description": "फसल के रोग पहचानें और आसान भाषा में "
+                       "कृषि मार्गदर्शन प्राप्त करें।",
+        "diagnosis": "फसल रोग की जाँच",
+        "upload": "फसल की फोटो अपलोड करें या खींचें",
+        "advisory": "कृषि सलाह",
+        "advisory_desc": "फसल की देखभाल और रोग प्रबंधन के लिए आसान सलाह पाएँ।",
+        "history": "मेरे परिणाम",
+        "history_desc": "अपनी पिछली फसल जाँच के परिणाम देखें।",
+        "start": "फसल की जाँच शुरू करें",
+        "change": "भाषा बदलें",
+        "footer": "स्वस्थ फसलें, समृद्ध किसान"
+    }
+}
+
+# ==========================================
+# DESIGN AND TYPOGRAPHY
+# ==========================================
+
+st.markdown("""
+<style>
+
+/* Main background */
+
+.stApp {
+    background-color: #F5F6F0;
+}
+
+[data-testid="stAppViewContainer"] {
+    background-color: #F5F6F0;
+}
+
+/* Font family */
+
+html, body, [class*="css"] {
+    font-family:
+        "Noto Sans Devanagari",
+        "Noto Sans",
+        sans-serif !important;
+}
+
+/* Main headings */
+
+h1 {
+    color: #203015 !important;
+    font-size: 36px !important;
+    font-weight: 800 !important;
+}
+
+h2 {
+    color: #2D5007 !important;
+    font-size: 28px !important;
+    font-weight: 750 !important;
+}
+
+h3 {
+    color: #334E3C !important;
+    font-size: 23px !important;
+    font-weight: 700 !important;
+}
+
+/* Normal text */
+
+p, label, li {
+    color: #334E3C !important;
+    font-size: 17px !important;
+    line-height: 1.7 !important;
+}
+
+/* Branding */
+
+.brand {
+    color: #203015;
+    font-size: 38px;
+    font-weight: 850;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    color: #334E3C;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Welcome heading */
+
+.welcome {
+    color: #2D5007;
+    font-size: 29px;
+    font-weight: 750;
+    text-align: center;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background-color: #598923 !important;
+    color: #FFFFFF !important;
+    border: 2px solid #447111 !important;
+    border-radius: 12px !important;
+    min-height: 58px;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    width: 100%;
+}
+
+.stButton > button p {
+    color: #FFFFFF !important;
+    font-size: 18px !important;
+}
+
+.stButton > button:hover {
+    background-color: #447111 !important;
+    border-color: #203015 !important;
+}
+
+/* Information cards */
+
+.app-card {
+    background-color: #EAF0E2;
+    border: 1px solid #84AF57;
+    border-radius: 15px;
+    padding: 23px;
+    min-height: 150px;
+    margin-bottom: 12px;
+}
+
+.app-card h3 {
+    color: #2D5007 !important;
+    font-size: 21px;
+    margin-top: 5px;
+}
+
+.app-card p {
+    color: #131B11 !important;
+    font-size: 17px !important;
+}
+
+/* Language buttons */
+
+.language-title {
+    color: #203015;
+    font-size: 28px;
+    font-weight: 750;
+    text-align: center;
+}
+
+/* Footer */
+
+.footer {
+    color: #334E3C;
+    font-size: 17px;
+    font-weight: 700;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Divider */
+
+hr {
+    border-color: #75853E !important;
+}
+
+/* Mobile responsiveness */
+
+@media(max-width: 768px) {
+
+    .brand {
+        font-size: 29px;
+    }
+
+    .welcome {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 24px !important;
+    }
+
+    p {
+        font-size: 16px !important;
+    }
+}
+
+</style>
+""", unsafe_allow_html=True)
+
+
+# ==========================================
+# SESSION STATE
+# ==========================================
+
+if "language" not in st.session_state:
+    st.session_state.language = None
+
+if "page" not in st.session_state:
+    st.session_state.page = "home"
+
+
+# ==========================================
+# SCREEN 1 - LANGUAGE SELECTION
+# ==========================================
+
+if st.session_state.language is None:
+
+    st.markdown("<br><br>", unsafe_allow_html=True)
+
+    st.markdown(
+        '<div class="brand">🌱 AGRISAARTHI</div>',
+        unsafe_allow_html=True
+    )
+
+    st.markdown(
+        '<div class="tagline">'
+        'Smart Agriculture • Healthy Crops • Better Future'
+        '</div>',
+        unsafe_allow_html=True
+    )
+
+    st.markdown("<br><br>", unsafe_allow_html=True)
+
+    st.markdown(
+        '<div class="language-title">'
+        'Choose Your Preferred Language'
+        '</div>',
+        unsafe_allow_html=True
+    )
+
+    st.markdown("<br>", unsafe_allow_html=True)
+
+    col1, col2, col3 = st.columns(3)
+
+    with col1:
+        if st.button("मराठी", key="marathi"):
+            st.session_state.language = "मराठी"
+            st.rerun()
+
+    with col2:
+        if st.button("हिंदी", key="hindi"):
+            st.session_state.language = "हिंदी"
+            st.rerun()
+
+    with col3:
+        if st.button("English", key="english"):
+            st.session_state.language = "English"
+            st.rerun()
+
+    st.markdown("<br><br><br>", unsafe_allow_html=True)
+
+    st.markdown(
+        '<div class="footer">'
+        '🌾 Healthy Crops, Prosperous Farmers 🌾'
+        '</div>',
+        unsafe_allow_html=True
+    )
+
+
+# ==========================================
+# SCREEN 2 - HOME SCREEN
+# ==========================================
+
+elif st.session_state.page == "home":
+
+    language = st.session_state.language
+    t = TEXT[language]
+
+    # Header
+
+    header1, header2 = st.columns([3, 1])
+
+    with header1:
+        st.markdown(
+            '<h1>🌱 AGRISAARTHI</h1>',
+            unsafe_allow_html=True
+        )
+
+    with header2:
+        if st.button(t["change"], key="change_language"):
+            st.session_state.language = None
+            st.session_state.page = "home"
+            st.rerun()
+
+    st.divider()
+
+    # Welcome
+
+    st.markdown(
+        f'<div class="welcome">{t["welcome"]}</div>',
+        unsafe_allow_html=True
+    )
+
+    st.markdown(
+        f'<div class="tagline">{t["subtitle"]}</div>',
+        unsafe_allow_html=True
+    )
+
+    st.markdown("<br>", unsafe_allow_html=True)
+
+    # Description card
+
+    st.markdown(
+        f"""
+        <div class="app-card">
+            <p>{t["description"]}</p>
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
+
+    # Services
+
+    st.subheader(t["diagnosis"])
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+
+        st.markdown(
+            f"""
+            <div class="app-card">
+                <h3>📸 {t["diagnosis"]}</h3>
+                <p>{t["upload"]}</p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
+
+        if st.button(t["start"], key="start_diagnosis"):
+            st.session_state.page = "diagnosis"
+            st.rerun()
+
+    with col2:
+
+        st.markdown(
+            f"""
+            <div class="app-card">
+                <h3>🌿 {t["advisory"]}</h3>
+                <p>{t["advisory_desc"]}</p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
+
+        st.button(
+            t["advisory"],
+            key="advisory_button",
+            disabled=True
+        )
+
+    st.markdown("<br>", unsafe_allow_html=True)
+
+    col3, col4 = st.columns(2)
+
+    with col3:
+
+        st.markdown(
+            f"""
+            <div class="app-card">
+                <h3>📋 {t["history"]}</h3>
+                <p>{t["history_desc"]}</p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
+
+        st.button(
+            t["history"],
+            key="history_button",
+            disabled=True
+        )
+
+    with col4:
+
+        st.markdown(
+            f"""
+            <div class="app-card">
+                <h3>🌍 {t["change"]}</h3>
+                <p>{t["choose"]}</p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
+
+        if st.button(t["change"], key="change_language_bottom"):
+            st.session_state.language = None
+            st.rerun()
+
+    st.divider()
+
+    st.markdown(
+        f'<div class="footer">🌾 {t["footer"]} 🌾</div>',
+        unsafe_allow_html=True
+    )
+
+
+# ==========================================
+# SCREEN 3 - CROP DIAGNOSIS
+# ==========================================
+
+if (
+    st.session_state.language is not None
+    and st.session_state.page == "diagnosis"
+):
+
+    language = st.session_state.language
+    t = TEXT[language]
+
+    st.divider()
+    st.subheader(t["diagnosis"])
+    st.write(t["upload"])
+
+    # Camera capture
+    camera_image = st.camera_input(
+        "Take a photograph of your crop",
+        key="crop_camera"
+    )
+
+    # Gallery upload
+    uploaded_file = st.file_uploader(
+        "Or select a photograph from your gallery",
+        type=["jpg", "jpeg", "png"],
+        key="crop_image"
+    )
+
+    # Prefer gallery image if selected, otherwise camera image
+    image_file = uploaded_file if uploaded_file is not None else camera_image
+
+    if image_file is not None:
+
+        image = Image.open(image_file).convert("RGB")
+
+        st.image(
+            image,
+            caption=t["upload"],
+            use_container_width=True
+       )
+        
+        if st.button("🔍 Analyse Crop", key="analyse_crop"):
+
+            with st.spinner("Analysing your crop..."):
+
+                try:
+                    model, class_names = get_prediction_resources()
+
+                    result = predict_disease(
+                        image,
+                        model,
+                        class_names
+                    )
+
+                    if result["success"]:
+
+                        st.session_state.analysis_result = result
+                        st.session_state.analysis_image = image.copy()
+                        st.session_state.page = "results"
+
+                        st.rerun()
+
+                    else:
+                        st.error(result["message"])
+
+                except Exception as error:
+                    st.error(f"Unable to analyse image: {error}")
+    if st.button("← " + t["welcome"], key="back_home"):
+        st.session_state.page = "home"
+        st.rerun()
+
+# ==========================================
+# SCREEN 4 - DISEASE RESULTS
+# ==========================================
+
+if (
+    st.session_state.language is not None
+    and st.session_state.page == "results"
+):
+
+    language = st.session_state.language
+    result = st.session_state.analysis_result
+    image = st.session_state.analysis_image
+
+    st.divider()
+    st.subheader("🌱 Crop Diagnosis Results")
+
+    st.image(
+        image,
+        caption="Analysed crop photograph",
+        width=400
+    )
+
+    crop = result["crop"]
+    disease = result["disease"]
+    confidence = result["confidence"]
+
+    st.markdown(f"### 🌾 Crop: {crop}")
+
+    if disease.lower() == "healthy":
+
+        st.success("✅ Your crop appears healthy!")
+
+        st.markdown(
+            "No disease was detected by the model. "
+            "Continue regular crop monitoring and care."
+        )
+
+    else:
+
+        st.error("⚠️ Possible crop disease detected")
+
+        st.markdown(
+            f"### 🔍 Detected condition: {disease}"
+        )
+
+        st.write(
+            "The image shows features associated with this condition. "
+            "Please verify the diagnosis before taking action."
+        )
+
+    st.metric(
+        "Model confidence score",
+        f"{confidence * 100:.2f}%"
+    )
+
+    if not result["is_confident"]:
+
+        st.warning(
+            "The prediction is uncertain. "
+            "Please capture another clear photograph "
+            "or consult an agricultural expert."
+        )
+
+    st.info(
+        "This is an AI-based image assessment, not a "
+        "confirmed field diagnosis."
+    )
+
+    if st.button("Continue to Agricultural Advisory 🌿"):
+        st.session_state.page = "advisory"
+        st.rerun()
+
+    if st.button("← Back to Crop Diagnosis"):
+        st.session_state.page = "diagnosis"
+        st.rerun()
+
+    if st.button("← Back to Home"):
+        st.session_state.page = "home"
+        st.rerun()

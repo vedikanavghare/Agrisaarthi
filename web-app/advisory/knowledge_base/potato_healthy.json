@@ -1,0 +1,13 @@
+{
+  "crop": "Potato",
+  "disease": "healthy",
+  "status": "No disease detected by the image model",
+  "message": "The model classified this image as healthy. This does not guarantee that the entire plant is disease-free. Continue regular crop monitoring and good agricultural practices.",
+  "precautions": [
+    "Inspect plants regularly for unusual symptoms.",
+    "Use healthy seeds or planting material.",
+    "Maintain suitable irrigation and balanced crop nutrition.",
+    "Follow recommended field sanitation practices."
+  ],
+  "diagnostic_warning": "A healthy prediction is not a guarantee of plant health. Seek expert advice if visible symptoms are present."
+}

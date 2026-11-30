@@ -1,0 +1,35 @@
+{
+  "crop": "Tomato",
+  "disease": "Spider mites Two-spotted spider mite",
+  "scientific_name": "Tetranychus urticae",
+  "disease_type": "Arthropod pest infestation",
+  "symptoms": [
+    "Tiny pale or yellow speckles appear on leaves.",
+    "Leaves may become bronze or reddish-brown.",
+    "Fine webbing may appear on the undersides of leaves during severe infestation.",
+    "Affected leaves may dry and fall.",
+    "Severe infestation can reduce plant growth and fruit production."
+  ],
+  "favourable_conditions": [
+    "Hot and dry weather",
+    "Dusty conditions",
+    "Low humidity"
+  ],
+  "prevention": [
+    "Inspect the undersides of leaves regularly.",
+    "Monitor plants during hot and dry weather.",
+    "Manage weeds around the crop.",
+    "Conserve naturally occurring predatory mites and other beneficial organisms."
+  ],
+  "management": [
+    "Check leaves for mites, eggs, fine webbing and feeding damage.",
+    "Identify the pest before choosing a control method.",
+    "Avoid unnecessary broad-spectrum pesticide applications.",
+    "Seek local agricultural advice for serious infestations."
+  ],
+  "chemical_control": "Miticides should only be used when necessary and when currently registered for tomato and the identified mite in India. Follow the product label and expert advice.",
+  "sources": [
+    "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_7.html",
+    "https://niphm.gov.in/IPMPackages/Tomato-R.pdf"
+  ]
+}

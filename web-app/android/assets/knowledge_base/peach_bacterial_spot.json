@@ -1,0 +1,41 @@
+{
+  "crop": "Peach",
+  "disease": "Bacterial spot",
+  "scientific_name": "Xanthomonas arboricola pv. pruni",
+  "disease_type": "Bacterial disease",
+  "symptoms": [
+    "Small water-soaked spots appear on the underside of leaves.",
+    "Leaf spots become angular, dark purple, brown or black.",
+    "Yellow areas may develop around infected leaf tissue.",
+    "Severely affected leaves may develop holes and fall prematurely.",
+    "Fruit develops small brown spots that become sunken as the fruit grows.",
+    "Fruit lesions may crack and develop pits."
+  ],
+  "favourable_conditions": [
+    "Warm and wet weather",
+    "Frequent rainfall",
+    "Heavy dew",
+    "Windy conditions combined with wet foliage"
+  ],
+  "prevention": [
+    "Choose resistant or less susceptible varieties where available.",
+    "Maintain appropriate tree spacing.",
+    "Avoid pruning during wet weather.",
+    "Maintain good orchard sanitation.",
+    "Monitor leaves and fruit regularly."
+  ],
+  "management": [
+    "Inspect leaves for angular spots and shot-hole symptoms.",
+    "Inspect fruit for sunken and cracked lesions.",
+    "Remove diseased branches where appropriate.",
+    "Maintain tree health and suitable orchard conditions.",
+    "Consult a local agricultural expert for disease confirmation and management."
+  ],
+  "chemical_control": "Chemical control options vary by location. Use only products currently registered for the crop and disease, following the product label and local agricultural expert advice.",
+  "diagnostic_warning": "Spray injury and other leaf spot diseases can resemble bacterial spot. Laboratory confirmation may be needed.",
+  "sources": [
+    "https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0004/1580071/Bacterial-spot.pdf",
+    "https://doi.org/10.1111/epp.12756",
+    "https://ipm.ucanr.edu/agriculture/stone-fruit/"
+  ]
+}

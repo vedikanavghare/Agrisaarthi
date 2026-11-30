@@ -1,0 +1,37 @@
+{
+  "crop": "Orange",
+  "disease": "Haunglongbing (Citrus greening)",
+  "scientific_name": "Candidatus Liberibacter asiaticus",
+  "disease_type": "Bacterial disease",
+  "symptoms": [
+    "Leaves may show irregular yellow and green blotchy mottling.",
+    "Young shoots may become yellow and upright.",
+    "Leaves may become small, leathery and develop prominent veins.",
+    "Branches may show dieback.",
+    "Fruits may remain partially green and develop an uneven shape.",
+    "Infected fruits may be small, contain poorly developed seeds and have reduced juice quality."
+  ],
+  "favourable_conditions": [
+    "Spread occurs through infected grafting or budding material.",
+    "The disease is transmitted by the citrus psyllid (Diaphorina citri)."
+  ],
+  "prevention": [
+    "Use certified disease-free planting and grafting material.",
+    "Monitor citrus trees regularly for blotchy leaf mottling and yellow shoots.",
+    "Monitor citrus psyllid populations.",
+    "Follow local plant-health and nursery regulations."
+  ],
+  "management": [
+    "Seek laboratory confirmation because nutritional disorders and other diseases can produce similar symptoms.",
+    "Contact an agricultural expert or ICAR-Central Citrus Research Institute for diagnosis.",
+    "Remove and replace confirmed infected trees according to local agricultural recommendations.",
+    "Manage citrus psyllid populations using locally approved integrated pest-management practices."
+  ],
+  "chemical_control": "There is no established curative treatment for infected trees. Any insecticide used for psyllid management must be currently registered for the crop and pest in the relevant location. Follow the product label and local expert advice.",
+  "diagnostic_warning": "Visual symptoms alone cannot confirm citrus greening. Laboratory diagnosis is recommended before deciding to remove a tree.",
+  "sources": [
+    "https://agritech.tnau.ac.in/crop_protection/citrus_diseases_5.html",
+    "https://nriipm.res.in/NCIPMPDFs/FOLDERS/PestofFruitFinal_.pdf",
+    "https://ccri.org.in/analytical-services/"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "crop": "Apple",
+  "disease": "Black rot",
+  "scientific_name": "Botryosphaeria obtusa",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Leaves may develop round spots with purple borders and tan centres.",
+    "Fruit may develop large brown spots with concentric rings.",
+    "Rotted fruit may remain firm and later become dried or mummified.",
+    "Branches may develop sunken, reddish-brown or cracked cankers.",
+    "Leaves on severely affected branches may wilt, turn brown and die."
+  ],
+  "favourable_conditions": [
+    "The disease is commonly associated with stressed trees and damaged or dead plant tissues."
+  ],
+  "prevention": [
+    "Prune out dead and diseased branches.",
+    "Remove rotted or mummified fruit from trees and the orchard floor.",
+    "Avoid unnecessary wounds to fruit and branches.",
+    "Maintain tree health through suitable orchard care."
+  ],
+  "management": [
+    "Inspect fruit, leaves and branches for symptoms.",
+    "Remove and dispose of affected fruit and diseased pruning material.",
+    "Seek local agricultural advice if cankers or fruit rot are widespread."
+  ],
+  "chemical_control": "Chemical options must be checked against current local registrations and product labels. Consult an agricultural expert before application.",
+  "sources": [
+    "https://apps.extension.umn.edu/garden/diagnose/plant/fruit/apple/leavesspots.html",
+    "https://extension.psu.edu/pest-management-in-apples-in-home-fruit-plantings"
+  ]
+}

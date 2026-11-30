@@ -1,0 +1,35 @@
+{
+  "crop": "Tomato",
+  "disease": "Septoria leaf spot",
+  "scientific_name": "Septoria lycopersici",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Numerous small round or irregular spots appear on leaves.",
+    "Spots have grey centres and dark margins.",
+    "Small dark fruiting bodies may appear inside lesions.",
+    "Spots may merge and cause leaf blighting.",
+    "Severe infection can cause extensive defoliation."
+  ],
+  "favourable_conditions": [
+    "High humidity",
+    "Persistent dew",
+    "Rain and leaf wetness"
+  ],
+  "prevention": [
+    "Remove infected crop debris.",
+    "Practise crop rotation.",
+    "Avoid overhead irrigation where practical.",
+    "Maintain good field sanitation."
+  ],
+  "management": [
+    "Inspect lower leaves regularly.",
+    "Remove and destroy affected plant parts.",
+    "Monitor disease progression towards upper leaves.",
+    "Seek local agricultural advice if infection becomes severe."
+  ],
+  "chemical_control": "Use only products currently registered for tomato Septoria leaf spot in India. Follow the product label and local expert advice.",
+  "sources": [
+    "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_4.html",
+    "https://niphm.gov.in/IPMPackages/Tomato-R.pdf"
+  ]
+}

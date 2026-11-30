@@ -1,0 +1,40 @@
+{
+  "crop": "Pepper, bell",
+  "disease": "Bacterial spot",
+  "scientific_name": "Xanthomonas species complex",
+  "disease_type": "Bacterial disease",
+  "symptoms": [
+    "Small water-soaked spots appear on leaves.",
+    "Leaf spots become brown or dark and may have angular or irregular shapes.",
+    "Severely infected leaves may turn yellow and fall prematurely.",
+    "Raised, brown, rough or scabby spots may develop on fruits.",
+    "Stems and other above-ground plant parts may also become infected."
+  ],
+  "favourable_conditions": [
+    "Warm temperatures",
+    "High humidity",
+    "Frequent rainfall",
+    "Prolonged moisture on leaves",
+    "Overhead irrigation that splashes water between plants"
+  ],
+  "prevention": [
+    "Use certified disease-free seeds and healthy transplants.",
+    "Choose resistant varieties where suitable.",
+    "Avoid overhead irrigation where practical.",
+    "Avoid handling plants when foliage is wet.",
+    "Practise crop rotation and remove infected crop residues."
+  ],
+  "management": [
+    "Inspect leaves, stems and fruits for characteristic spots.",
+    "Remove severely infected plant material where appropriate.",
+    "Maintain field sanitation.",
+    "Seek local agricultural advice for disease confirmation and management."
+  ],
+  "chemical_control": "Copper-based bactericides may help reduce disease spread in some situations, but effectiveness varies and copper resistance occurs. Use only products currently registered for the crop and disease in the relevant location. Follow the label and consult an agricultural expert.",
+  "diagnostic_warning": "Other leaf spot diseases and spray injury can resemble bacterial spot. Laboratory diagnosis may be required for confirmation.",
+  "sources": [
+    "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/bacterial-spot-of-tomato-and-pepper",
+    "https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/",
+    "https://www.ipsdis.org/image/catalog/Abstract/ac524402ce322db561c076d70e2d4756.pdf"
+  ]
+}

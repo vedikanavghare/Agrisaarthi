@@ -1,0 +1,37 @@
+{
+  "crop": "Tomato",
+  "disease": "Tomato mosaic virus",
+  "scientific_name": "Tomato mosaic virus (ToMV)",
+  "disease_type": "Viral disease",
+  "symptoms": [
+    "Light and dark green mosaic patterns appear on leaves.",
+    "Leaves may become puckered, curled or distorted.",
+    "Young plants may become stunted.",
+    "Leaflets may become narrow or develop fern-like shapes.",
+    "Fruit size and quality may be reduced."
+  ],
+  "favourable_conditions": [
+    "Infected seeds or transplants",
+    "Mechanical spread through contaminated hands and tools",
+    "Contact between infected and healthy plants"
+  ],
+  "prevention": [
+    "Use healthy seeds and seedlings.",
+    "Disinfect tools and equipment.",
+    "Wash hands after handling infected plants.",
+    "Remove infected plants according to local recommendations.",
+    "Maintain field sanitation."
+  ],
+  "management": [
+    "Inspect leaves for characteristic light and dark green mosaic patterns.",
+    "Remove severely infected plants.",
+    "Clean tools and equipment between plants.",
+    "Avoid handling healthy plants immediately after infected plants."
+  ],
+  "chemical_control": "There is no curative pesticide treatment for virus-infected plants. Focus on sanitation and prevention of mechanical spread.",
+  "diagnostic_warning": "Nutrient deficiencies and other viral diseases may produce similar mosaic symptoms. Laboratory confirmation may be needed.",
+  "sources": [
+    "https://agritech.tnau.ac.in/org_farm/orgfarm_hortidiseases.html",
+    "https://www.manage.gov.in/publications/eBooks/Green%20Technologies%20for%20Sustainable%20Management.pdf"
+  ]
+}

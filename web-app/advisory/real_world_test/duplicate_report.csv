@@ -1,0 +1,7 @@
+filename,crop,actual_condition,image_path,image_hash,is_duplicate
+tomato photo 1.jpeg,Tomato,symptomatic_unknown,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 1.jpeg,1e320039c5e745e0f5dc853d2669f63383b76b76b9089fb5981d16caae8fa05c,False
+tomato photo 2.jpeg,Tomato,symptomatic_unknown,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 2.jpeg,11a9fdfab701e4992bb383078a13c99080c2051f36fdebe245c4b2987b92976f,False
+tomato photo 3.jpeg,Tomato,symptomatic_unknown,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 3.jpeg,e43c212e062914f57ea2d1f20c40e90f33fe5725f890ea0abd4313c25e695d9f,False
+tomato photo 4.jpeg,Tomato,healthy,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 4.jpeg,d030d83d3b9b93b8fd5a620b0622bc7a5cc201d39573d8865e6011faaa127a1e,False
+tomato photo 5.jpeg,Tomato,healthy,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 5.jpeg,f175503631612661e95e31b5ae9bd3449b594944711a6d8d40f8bb01427a4527,False
+tomato photo 6.jpeg,Tomato,symptomatic_unknown,/home/sarthak/agrisaarthi/advisory/real_world_test/images/tomato photo 6.jpeg,4549199aca5755876c4deb873451a6f78f8faa178777914040c87d2c7349e996,False

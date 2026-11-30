@@ -1,0 +1,35 @@
+{
+  "crop": "Grape",
+  "disease": "Black rot",
+  "scientific_name": "Guignardia bidwellii",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Reddish-brown circular spots develop on the upper surface of leaves.",
+    "Mature leaf spots develop small black fruiting bodies.",
+    "Infected berries become dark brown and develop black fruiting bodies.",
+    "Affected berries eventually shrivel into hard, black mummies.",
+    "Young shoots may develop dark lesions or cankers."
+  ],
+  "favourable_conditions": [
+    "Warm and wet weather",
+    "Frequent rainfall",
+    "Prolonged leaf wetness"
+  ],
+  "prevention": [
+    "Remove mummified berries from vines and vineyard floors.",
+    "Remove infected canes and pruning material.",
+    "Maintain an open canopy through suitable pruning and shoot management.",
+    "Monitor vines during wet weather."
+  ],
+  "management": [
+    "Inspect leaves, shoots and berries for characteristic symptoms.",
+    "Collect and dispose of mummified berries and infected plant material.",
+    "Improve canopy airflow through appropriate pruning.",
+    "Seek local agricultural advice for further management."
+  ],
+  "chemical_control": "Use only products currently registered for grape black rot in the relevant location. Follow the product label and consult a local agricultural expert.",
+  "sources": [
+    "https://extension.psu.edu/grape-disease-black-rot",
+    "https://ppqs.gov.in/sites/default/files/ipm_pop_grapes.pdf"
+  ]
+}

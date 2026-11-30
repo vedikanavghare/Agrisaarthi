@@ -1,0 +1,31 @@
+{
+  "crop": "Apple",
+  "disease": "Apple scab",
+  "scientific_name": "Venturia inaequalis",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Olive-green to brown spots appear on leaves.",
+    "Spots may become dark brown or black.",
+    "Infected leaves may turn yellow and fall early.",
+    "Fruit may develop brown, raised, corky spots and become cracked or deformed."
+  ],
+  "favourable_conditions": [
+    "Rainy and humid weather",
+    "Prolonged moisture on leaves"
+  ],
+  "prevention": [
+    "Choose disease-resistant apple varieties where suitable.",
+    "Remove fallen infected leaves.",
+    "Prune trees to improve airflow and help leaves dry faster."
+  ],
+  "management": [
+    "Monitor leaves and fruit for characteristic scab lesions.",
+    "Remove and properly dispose of infected fallen leaves.",
+    "Seek local agricultural advice for further disease management."
+  ],
+  "chemical_control": "Use only products currently registered for apple scab in the relevant location, following the product label and local expert advice.",
+  "sources": [
+    "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/apple-scab",
+    "https://apps.extension.umn.edu/garden/diagnose/plant/fruit/apple/leavesspots.html"
+  ]
+}

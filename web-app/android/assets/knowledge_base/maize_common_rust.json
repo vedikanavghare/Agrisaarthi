@@ -1,0 +1,32 @@
+{
+  "crop": "Corn (maize)",
+  "disease": "Common rust",
+  "scientific_name": "Puccinia sorghi",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Small flecks appear on maize leaves.",
+    "Circular or elongated cinnamon-brown powdery pustules develop on both leaf surfaces.",
+    "Pustules may become brownish-black as the crop matures.",
+    "Severe infection may spread to leaf sheaths and other plant parts."
+  ],
+  "favourable_conditions": [
+    "Cool to moderately warm temperatures",
+    "Moist weather",
+    "High humidity"
+  ],
+  "prevention": [
+    "Grow locally recommended resistant maize hybrids.",
+    "Monitor leaves regularly for rust pustules.",
+    "Manage volunteer plants and alternate hosts where appropriate."
+  ],
+  "management": [
+    "Inspect both surfaces of leaves for cinnamon-brown pustules.",
+    "Monitor disease development during crop growth.",
+    "Seek local agricultural advice if infection becomes severe."
+  ],
+  "chemical_control": "Chemical treatment must be based on current local registration, crop stage and expert advice. Follow the product label.",
+  "sources": [
+    "https://agritech.tnau.ac.in/crop_protection/maize_disease_new/maize_4.html",
+    "https://rkbassam.aau.ac.in/maize"
+  ]
+}

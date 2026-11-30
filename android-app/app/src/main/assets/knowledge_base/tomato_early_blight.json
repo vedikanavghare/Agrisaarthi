@@ -1,0 +1,36 @@
+{
+  "crop": "Tomato",
+  "disease": "Early Blight",
+  "scientific_name": "Alternaria solani",
+  "category": "Fungal Disease",
+  "symptoms": [
+    "Brown spots with concentric rings on leaves",
+    "Yellowing around infected areas",
+    "Disease commonly starts on older leaves",
+    "Dark lesions may appear on stems and fruits"
+  ],
+  "favourable_conditions": [
+    "Warm weather",
+    "High humidity",
+    "Prolonged leaf wetness"
+  ],
+  "prevention": [
+    "Use healthy seeds and seedlings",
+    "Practise crop rotation",
+    "Remove infected plant debris",
+    "Avoid excessive leaf wetness"
+  ],
+  "management": [
+    "Remove severely infected leaves",
+    "Maintain proper plant spacing",
+    "Follow locally verified disease-management recommendations"
+  ],
+  "chemical_control": {
+    "status": "Requires local verification",
+    "instruction": "Use only registered products according to their approved label and agricultural expert advice."
+  },
+  "source": {
+    "organization": "Tamil Nadu Agricultural University",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_2.html"
+  }
+}

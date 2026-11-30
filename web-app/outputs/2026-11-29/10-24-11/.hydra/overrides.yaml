@@ -1,0 +1,9 @@
+- +base.model_class=llama3
+- +base.params=/home/sarthak/agrisaarthi/models/llama32_1b/original/params.json
+- +base.checkpoint=/home/sarthak/agrisaarthi/models/llama32_1b/original/consolidated.00.pth
+- +base.tokenizer_path=/home/sarthak/agrisaarthi/models/llama32_1b/original/tokenizer.model
+- +export.output_dir=/home/sarthak/agrisaarthi/models/exported
+- +export.output_name=agrisaarthi_llama32_1b
+- +export.max_seq_length=128
+- +export.max_context_length=128
+- +debug.verbose=true

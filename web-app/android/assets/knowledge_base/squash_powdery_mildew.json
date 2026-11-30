@@ -1,0 +1,41 @@
+{
+  "crop": "Squash",
+  "disease": "Powdery mildew",
+  "scientific_name": "Podosphaera xanthii and Golovinomyces cichoracearum",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Small pale yellow spots may appear on leaves.",
+    "White or grey powdery fungal growth develops on leaf surfaces.",
+    "Powdery patches gradually enlarge and may cover large areas of leaves.",
+    "Infection may also affect stems and leaf stalks.",
+    "Severely infected leaves become yellow, brown, dry and papery.",
+    "Premature leaf death can expose fruits to sunscald."
+  ],
+  "favourable_conditions": [
+    "Moderate to warm temperatures",
+    "High humidity",
+    "Dense plant growth and poor air circulation",
+    "Excessive nitrogen fertilization can increase susceptibility."
+  ],
+  "prevention": [
+    "Grow resistant or tolerant varieties where available.",
+    "Maintain suitable spacing between plants.",
+    "Control weeds and improve air circulation.",
+    "Avoid excessive nitrogen fertilization.",
+    "Inspect older leaves regularly for early symptoms."
+  ],
+  "management": [
+    "Check upper and lower leaf surfaces for white powdery patches.",
+    "Remove severely affected plant material where appropriate.",
+    "Maintain good airflow through proper spacing and weed management.",
+    "Monitor plants regularly because the disease can spread rapidly.",
+    "Consult a local agricultural expert for further management."
+  ],
+  "chemical_control": "Use only products currently registered for squash powdery mildew in India. Follow the product label and obtain local agricultural expert advice before application.",
+  "diagnostic_warning": "Powdery mildew should be distinguished from downy mildew, which typically produces angular yellow lesions and downy growth on the underside of leaves.",
+  "sources": [
+    "https://www.icar-ciah.org/include/pdf/technical_bulletin/2018/protected_cultivation.pdf",
+    "https://ipm.ucanr.edu/agriculture/cucurbits/powdery-mildew/",
+    "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits"
+  ]
+}

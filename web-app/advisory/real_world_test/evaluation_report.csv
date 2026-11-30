@@ -1,0 +1,7 @@
+filename,actual_condition,predicted_class,confidence,top_2,top_2_confidence,top_3,top_3_confidence,predicted_condition,actual_binary,correct
+tomato photo 1.jpeg,symptomatic_unknown,Tomato___Early_blight,99.83,Tomato___Late_blight,0.13,Strawberry___Leaf_scorch,0.04,diseased,diseased,True
+tomato photo 2.jpeg,symptomatic_unknown,Tomato___Early_blight,66.42,Strawberry___Leaf_scorch,32.8,Tomato___Late_blight,0.66,diseased,diseased,True
+tomato photo 3.jpeg,symptomatic_unknown,Tomato___Late_blight,56.8,Strawberry___Leaf_scorch,17.34,Corn_(maize)___healthy,8.82,diseased,diseased,True
+tomato photo 4.jpeg,healthy,Tomato___Late_blight,98.42,Tomato___Early_blight,1.48,Strawberry___Leaf_scorch,0.1,diseased,healthy,False
+tomato photo 5.jpeg,healthy,Tomato___Late_blight,91.98,Tomato___Early_blight,7.5,Strawberry___Leaf_scorch,0.49,diseased,healthy,False
+tomato photo 6.jpeg,symptomatic_unknown,Corn_(maize)___Northern_Leaf_Blight,41.01,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,35.31,Corn_(maize)___healthy,16.78,diseased,diseased,True

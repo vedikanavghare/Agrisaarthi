@@ -1,0 +1,35 @@
+{
+  "crop": "Tomato",
+  "disease": "Bacterial spot",
+  "scientific_name": "Xanthomonas species complex",
+  "disease_type": "Bacterial disease",
+  "symptoms": [
+    "Small water-soaked brown spots appear on leaves.",
+    "Spots may develop yellow halos.",
+    "Severely infected older leaves may fall.",
+    "Small water-soaked spots develop on green fruits.",
+    "Fruit lesions may become raised, brown and scabby."
+  ],
+  "favourable_conditions": [
+    "Warm and wet weather",
+    "High humidity",
+    "Rain splash and prolonged leaf wetness"
+  ],
+  "prevention": [
+    "Use disease-free seeds and healthy seedlings.",
+    "Practise crop rotation.",
+    "Avoid overhead irrigation where practical.",
+    "Maintain field sanitation."
+  ],
+  "management": [
+    "Inspect leaves and fruits for water-soaked spots.",
+    "Remove severely infected plant material.",
+    "Avoid handling plants when foliage is wet.",
+    "Seek agricultural expert advice for confirmation."
+  ],
+  "chemical_control": "Use only products currently registered for tomato bacterial spot in India. Follow the product label and local expert advice.",
+  "sources": [
+    "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_11.html",
+    "https://niphm.gov.in/IPMPackages/Tomato-R.pdf"
+  ]
+}

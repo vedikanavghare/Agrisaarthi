@@ -1,0 +1,41 @@
+{
+  "crop": "Strawberry",
+  "disease": "Leaf scorch",
+  "scientific_name": "Diplocarpon earlianum",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Round to angular purplish or brownish blotches appear on strawberry leaves.",
+    "Small irregular purple spots develop on the upper leaf surface.",
+    "Tissue between numerous spots may become red or purplish.",
+    "Infected leaves eventually turn brown, dry and curl at the margins.",
+    "Severely affected leaves develop a burnt or scorched appearance.",
+    "Infection may also affect petioles and fruit."
+  ],
+  "favourable_conditions": [
+    "Long periods of leaf wetness",
+    "Frequent rainfall",
+    "Poor air circulation in the plant canopy",
+    "Poorly drained soil"
+  ],
+  "prevention": [
+    "Use healthy, disease-free strawberry planting material.",
+    "Plant in well-drained soil.",
+    "Maintain good air circulation in the strawberry canopy.",
+    "Avoid prolonged leaf wetness.",
+    "Monitor leaves regularly for early symptoms."
+  ],
+  "management": [
+    "Inspect leaves for irregular purple or brown blotches.",
+    "Remove severely affected old leaves where appropriate.",
+    "Maintain field sanitation.",
+    "Improve drainage and canopy airflow.",
+    "Consult a local horticultural expert for further disease management."
+  ],
+  "chemical_control": "The ICAR-CAFRI bulletin mentions recommended fungicides for disease management but does not specify a product in its leaf scorch section. Use only products currently registered for strawberry leaf scorch in India, following the product label and local agricultural expert advice.",
+  "diagnostic_warning": "Leaf scorch can resemble common strawberry leaf spot and other disorders. Purple spots without pale centres are characteristic, but expert confirmation may be needed.",
+  "sources": [
+    "https://cafri.res.in/wp-content/uploads/Strawberry%20Cultivation.pdf",
+    "https://ipm.ucanr.edu/home-and-landscape/leaf-scorch-of-strawberries/",
+    "https://ask.ifas.ufl.edu/publication/pp359"
+  ]
+}

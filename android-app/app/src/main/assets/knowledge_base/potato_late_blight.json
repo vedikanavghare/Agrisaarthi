@@ -1,0 +1,41 @@
+{
+  "crop": "Potato",
+  "disease": "Late blight",
+  "scientific_name": "Phytophthora infestans",
+  "disease_type": "Oomycete disease",
+  "symptoms": [
+    "Water-soaked pale green or irregular spots develop on leaves.",
+    "Lesions enlarge and become brown, purple-brown or black.",
+    "White growth may appear on the underside of leaves around active lesions during humid conditions.",
+    "Infection can spread to leaf stalks and stems.",
+    "Affected stems may turn dark and collapse.",
+    "Tubers may develop brown or purplish lesions with rusty-brown internal tissue."
+  ],
+  "favourable_conditions": [
+    "High humidity",
+    "Cool temperatures",
+    "Frequent rainfall",
+    "Prolonged leaf wetness"
+  ],
+  "prevention": [
+    "Plant healthy, disease-free seed tubers.",
+    "Grow locally recommended resistant or tolerant varieties.",
+    "Avoid waterlogging and maintain suitable field drainage.",
+    "Remove volunteer potato plants and infected crop residues.",
+    "Monitor crops regularly during cool, humid and rainy weather."
+  ],
+  "management": [
+    "Inspect leaves, stems and tubers for water-soaked lesions and characteristic white growth.",
+    "Remove infected plant material according to local agricultural recommendations.",
+    "Avoid storing visibly infected tubers.",
+    "Seek prompt agricultural advice because the disease can spread rapidly."
+  ],
+  "chemical_control": "Fungicide selection and application schedules must follow current Indian registrations, local disease forecasts and agricultural expert recommendations. Follow product labels strictly.",
+  "diagnostic_warning": "Late blight can progress rapidly. Seek prompt expert confirmation when characteristic symptoms appear.",
+  "sources": [
+    "https://niphm.gov.in/IPMPackages/Potato.pdf",
+    "https://rkbassam.aau.ac.in/crops/Potato",
+    "https://epubs.icar.org.in/index.php/IndFarm/article/view/48821",
+    "https://epubs.icar.org.in/index.php/IndHort/article/view/102049"
+  ]
+}

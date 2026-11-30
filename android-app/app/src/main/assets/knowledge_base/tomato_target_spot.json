@@ -1,0 +1,35 @@
+{
+  "crop": "Tomato",
+  "disease": "Target Spot",
+  "scientific_name": "Corynespora cassiicola",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Small brown spots appear on leaves.",
+    "Spots enlarge and may develop concentric rings.",
+    "Lesions may become irregular and dark brown.",
+    "Stem lesions may develop and become elongated.",
+    "Fruit may develop dark, sunken lesions near the stem end."
+  ],
+  "favourable_conditions": [
+    "Warm temperatures",
+    "High humidity",
+    "Frequent rainfall and leaf wetness"
+  ],
+  "prevention": [
+    "Use healthy planting material.",
+    "Maintain adequate spacing and airflow.",
+    "Remove infected plant debris.",
+    "Avoid prolonged leaf wetness."
+  ],
+  "management": [
+    "Inspect leaves, stems and fruits for concentric lesions.",
+    "Remove severely affected plant material where appropriate.",
+    "Maintain field sanitation.",
+    "Seek expert confirmation because other leaf spot diseases may look similar."
+  ],
+  "chemical_control": "Use only products currently registered for tomato target spot in India. Follow the product label and local agricultural expert advice.",
+  "sources": [
+    "https://www.cropscience.bayer.africa/content/dam/bayer-vegetables/multi-country/disease-guides/disease-guide-pdfs/Seminis_Tomato_Disease_Guide.pdf",
+    "https://niphm.gov.in/IPMPackages/Tomato-R.pdf"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "crop": "Corn (maize)",
+  "disease": "Cercospora leaf spot Gray leaf spot",
+  "scientific_name": "Cercospora zeae-maydis",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Small spots may initially appear on lower leaves.",
+    "Mature lesions become tan, grey or brown.",
+    "Lesions are typically long and rectangular, limited by leaf veins.",
+    "Lesions may merge and cause large areas of leaf tissue to die."
+  ],
+  "favourable_conditions": [
+    "Warm and humid weather",
+    "High relative humidity",
+    "Prolonged leaf wetness"
+  ],
+  "prevention": [
+    "Grow locally recommended resistant or tolerant maize hybrids.",
+    "Practise crop rotation.",
+    "Manage infected crop residues.",
+    "Maintain appropriate crop spacing."
+  ],
+  "management": [
+    "Monitor lower leaves for rectangular grey lesions.",
+    "Remove or manage infected crop residues appropriately.",
+    "Seek local agricultural advice for disease management."
+  ],
+  "chemical_control": "Use only products currently registered for this disease and crop in the relevant location. Follow the label and local agricultural expert advice.",
+  "sources": [
+    "https://www.uaex.uada.edu/farm-ranch/pest-management/plant-disease/corn.aspx",
+    "https://ewb.seedsnet.in/modules/en-infonet/export/print%24ct%24123%24crops.html"
+  ]
+}

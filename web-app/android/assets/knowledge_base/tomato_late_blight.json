@@ -1,0 +1,35 @@
+{
+  "crop": "Tomato",
+  "disease": "Late blight",
+  "scientific_name": "Phytophthora infestans",
+  "disease_type": "Oomycete disease",
+  "symptoms": [
+    "Irregular water-soaked greenish or dark patches appear on leaves.",
+    "Lesions enlarge and become brown or black.",
+    "White fungal-like growth may appear around lesions on leaf undersides during humid weather.",
+    "Dark lesions may develop on stems.",
+    "Fruits may develop firm, greasy-looking brown patches."
+  ],
+  "favourable_conditions": [
+    "Cool and humid weather",
+    "Frequent rainfall",
+    "Prolonged leaf wetness"
+  ],
+  "prevention": [
+    "Use healthy seedlings.",
+    "Maintain proper plant spacing.",
+    "Avoid prolonged leaf wetness.",
+    "Remove infected crop residues.",
+    "Monitor crops during cool and wet weather."
+  ],
+  "management": [
+    "Inspect leaves, stems and fruits regularly.",
+    "Remove infected plant material according to local recommendations.",
+    "Seek prompt agricultural advice because the disease can spread rapidly."
+  ],
+  "chemical_control": "Use only products currently registered for tomato late blight in India. Follow product labels and local agricultural expert advice.",
+  "sources": [
+    "https://niphm.gov.in/IPMPackages/Tomato-R.pdf",
+    "https://agritech.tnau.ac.in/govt_schemes_services/aas/tomato_ex2.html"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "crop": "Grape",
+  "disease": "Leaf blight (Isariopsis leaf spot)",
+  "scientific_name": "Pseudocercospora vitis",
+  "disease_type": "Fungal disease",
+  "symptoms": [
+    "Large irregular spots develop on grape leaves.",
+    "Early spots may appear dull red or brown.",
+    "Older lesions become black and brittle.",
+    "Severe infection may affect large portions of the leaf."
+  ],
+  "favourable_conditions": [
+    "The disease is commonly observed late in the growing season.",
+    "Poorly managed vineyard canopies may favour disease development."
+  ],
+  "prevention": [
+    "Maintain suitable vine spacing.",
+    "Prune and position shoots to improve air circulation.",
+    "Thin dense canopy growth where appropriate.",
+    "Monitor older leaves for irregular dark lesions."
+  ],
+  "management": [
+    "Inspect leaves for irregular reddish-brown spots that become black and brittle.",
+    "Remove severely affected plant material where appropriate.",
+    "Improve airflow through suitable pruning and shoot thinning.",
+    "Seek local agricultural advice if disease becomes widespread."
+  ],
+  "chemical_control": "Do not assume that a fungicide recommended for another grape disease will control this disease. Check current local registration and obtain agricultural expert advice.",
+  "sources": [
+    "https://content.ces.ncsu.edu/north-carolina-winegrape-growers-guide/chapter-8-pest-management",
+    "https://gd.eppo.int/taxon/MYCOPS"
+  ]
+}

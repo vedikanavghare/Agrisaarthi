@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.gradle/
+**/build/
+local.properties
+.idea/
+.env
+*.pte
+
+# Large datasets and downloaded AI models
+web-app/datasets/
+web-app/models/
+web-app/.venv/
+web-app/executorch_env/
+**/__pycache__/
+*.zip
+*.safetensors
+*.pth
+*.pte
+web-app/indictrans_env/
